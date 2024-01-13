@@ -92,3 +92,5 @@ _**7. Spatial Indexing:**_
 
 * Grid Indexing: Divide the vector space into a grid and index vectors based on their grid cell.
 * Quadtree/Octree: Hierarchical spatial indexing structures that can be used for spatially organizing vector data.
+
+reference : Wikipedia and github
